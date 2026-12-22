@@ -2,7 +2,7 @@
 
 > A Unity practice project in C# that puts a heart-based health bar under NUnit edit mode tests with test data builders.
 
-Unity 單元測試練習專案,2021 年 4 月建立。題目是一條用愛心表示的血條,邏輯放在不繼承 `MonoBehaviour` 的類別裡,並用 NUnit 測試。
+Unity 單元測試練習專案。2021 年 4 月提交到 GitHub,`.meta` 檔記錄的檔案建立時間是 2017 年 9 月。題目是一條用愛心表示的血條,邏輯放在不繼承 `MonoBehaviour` 的類別裡,並用 NUnit 測試。
 
 ## 內容
 
