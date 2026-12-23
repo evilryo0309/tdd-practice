@@ -6,6 +6,8 @@
 
 Unity 單元測試練習專案。2021 年 4 月提交到 GitHub,`.meta` 檔記錄的檔案建立時間是 2017 年 9 月。題目是一條用愛心表示的血條,邏輯放在不繼承 `MonoBehaviour` 的類別裡,並用 NUnit 測試。
 
+**[作品頁 Work page](https://evilryo0309.github.io/work/tdd-practice/)**
+
 ## 課程來源
 
 這個專案跟著 Infallible Code 的 [TDD in Unity](https://youtu.be/R1aO4Tmw3zA) 影片系列練習。系列的原始碼在 [charlieamat/tdd-in-unity](https://github.com/charlieamat/tdd-in-unity),這裡的大部分程式碼和它相同。
