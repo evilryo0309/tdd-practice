@@ -47,6 +47,11 @@ ExportedObj/
 *.opendb
 *.VC.db
 
+# Project that runs the edit mode tests without Unity
+!/DotnetTests/DotnetTests.csproj
+/DotnetTests/bin/
+/DotnetTests/obj/
+
 # Unity3D generated meta files
 *.pidb.meta
 *.pdb.meta
